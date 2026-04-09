@@ -1,0 +1,6 @@
+# Project place file
+/mm-tests.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
