@@ -4,3 +4,10 @@
 # Roblox Studio lock files
 /*.rbxlx.lock
 /*.rbxl.lock
+
+# Folders
+.pesde/
+luau_packages/
+lune_packages/
+roblox_packages/
+roblox_server_packages/
