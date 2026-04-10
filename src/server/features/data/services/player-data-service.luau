@@ -93,6 +93,11 @@ function PlayerDataService:OnPlayerRemoving(player: Player)
 		profile:EndSession()
 	end
 
+	if self._dataUpdateCleanups[player] then
+		self._dataUpdateCleanups[player]()
+		self._dataUpdateCleanups[player] = nil
+	end
+
 	PlayerData:remove(player)
 end
 
