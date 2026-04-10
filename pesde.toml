@@ -11,9 +11,19 @@ environment = "roblox"
 [indices]
 default = "https://github.com/pesde-pkg/index"
 
+[wally_indices]
+default = "https://github.com/UpliftGames/wally-index"
+
 [scripts]
 roblox_sync_config_generator = ".pesde/scripts/roblox_sync_config_generator.luau"
 sourcemap_generator = ".pesde/scripts/sourcemap_generator.luau"
+
+[dependencies]
+charm = { wally = "littensy/charm", version = "^0.10.0" }
+profilestore ={ wally = "lm-loleris/profilestore", version = "^1.0.3" }
+charm-sync = { wally = "littensy/charm-sync", version = "^0.3.0" }
+remo = { wally = "littensy/remo", version = "^1.5.3" }
+t = { wally = "osyrisrblx/t", version = "^3.1.1" }
 
 [dev_dependencies]
 scripts = { name = "pesde/scripts_rojo", version = "^0.2.0", target = "lune" }
